@@ -10,7 +10,8 @@ The code is the same; a few results are not, because the formats work differentl
 | Page numbers in a table of contents | empty until updated | shown by LibreOffice |
 | Rejecting a change of formatting | supported, except of numbering and merged cells | `ErrUnsupported` |
 | Content controls | `Controls`, `SetControl` | none |
-| `Continuous` and `VAlign` of pages | supported | `ErrUnsupported` |
+| `PageStyle.Continuous`, and `VAlignMiddle` or `VAlignBottom` of pages | supported | `ErrUnsupported` |
+| Page borders | measured from the text outwards | drawn inside the margins, taking space from the text |
 | `TableStyle.Style` | supported | `ErrUnsupported` |
 | `TextBottomToTop` in a cell | in the format | an extension of LibreOffice |
 | `SetBlock` and block marks inside a list item | supported | `ErrUnsupported` |

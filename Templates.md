@@ -8,7 +8,7 @@ Body, headers, footers, tables, text boxes, notes and comments are covered.
 
 | Method | What it does |
 |---|---|
-| `Variables()` | names of the marks, without repeats |
+| `Variables()` | names of the marks, without repeats, including the `/name` that closes a block |
 | `SetValue(name, value)` | fills every `${name}` with text |
 | `SetValues(map)` | fills several marks in a single pass |
 | `SetInline(name, build)` | formatted text, links and more where the mark is |

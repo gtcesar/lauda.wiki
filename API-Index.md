@@ -118,6 +118,7 @@ explained with their types.
 | `TextTopToBottom` | constant | [Tables](Tables) |
 | `TOCStyle` | type | [Links Notes and Contents](Links-Notes-and-Contents) |
 | `UnderlineDashed` | constant | [Formatting](Formatting) |
+| `UnderlineDefault` | constant | [Formatting](Formatting) |
 | `UnderlineDotted` | constant | [Formatting](Formatting) |
 | `UnderlineDouble` | constant | [Formatting](Formatting) |
 | `UnderlineSingle` | constant | [Formatting](Formatting) |

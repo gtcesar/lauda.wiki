@@ -16,7 +16,7 @@ fields may be added in later versions.
 | `lauda.Pt(v)` | points, 1/72 inch |
 | `lauda.Px(v)` | screen pixels, 1/96 inch |
 
-Colours are `RRGGBB` strings, with or without `#` in the text colour, such as `"1565C0"`.
+Colours are `RRGGBB` strings, with or without `#`, such as `"1565C0"`.
 
 ## TextStyle
 
@@ -28,7 +28,7 @@ Its `Position` is a `lauda.TextPosition` and `UnderlineStyle` a `lauda.Underline
 | `Font`, `Size` | font name; size in points |
 | `Color`, `Background` | colour of the text and behind it |
 | `Bold`, `Italic`, `Underline`, `Strike` | |
-| `UnderlineStyle` | `UnderlineSingle`, `UnderlineDouble`, `UnderlineThick`, `UnderlineDotted`, `UnderlineDashed`, `UnderlineWavy`, `UnderlineWords` |
+| `UnderlineStyle` | underlines by itself: `UnderlineDefault` (what `Underline` says), `UnderlineSingle`, `UnderlineDouble`, `UnderlineThick`, `UnderlineDotted`, `UnderlineDashed`, `UnderlineWavy`, `UnderlineWords` |
 | `DoubleStrike` | two lines through, instead of `Strike` |
 | `Position` | `PositionDefault`, `Superscript`, `Subscript` |
 | `Caps`, `SmallCaps` | shown as capitals; the text does not change |

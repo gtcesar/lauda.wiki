@@ -31,7 +31,7 @@ n, err := doc.SetImage("photo", photo, lauda.ImageStyle{Height: lauda.Cm(4)})
 
 ## Size
 
-- With no size, the picture keeps its pixel size at 96 dpi, reduced to fit the page.
+- With no size, the picture keeps its pixel size at 96 dpi, reduced to fit the column of its section.
 - With only `Width` or `Height`, the proportion is kept.
 - With both, it fits inside that box, unless `Stretch` is set.
 - The same picture used many times is stored once. Photos are not resampled.

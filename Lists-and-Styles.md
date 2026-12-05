@@ -18,7 +18,7 @@ steps.AddItem(1).AddText("Use the same maker.") // one level in
 | Field | Meaning |
 |---|---|
 | `Kind` | `lauda.Bullets` (default) or `lauda.Numbers` |
-| `Start` | first number |
+| `Start` | first number; refused when the first level is a bullet |
 | `Levels` | `[]lauda.ListLevel`, from the outermost |
 
 ### ListLevel
@@ -28,14 +28,14 @@ steps.AddItem(1).AddText("Use the same maker.") // one level in
 | `Bullet` | one character |
 | `Format` | `FormatDecimal`, `FormatLowerRoman`, `FormatUpperRoman`, `FormatLowerLetter`, `FormatUpperLetter`, or `FormatDefault` |
 | `Pattern` | text around the number, `%` standing for it; `"%."` if empty |
-| `Parents` | the numbers of the outer levels come first, as in 1.2.3 |
+| `Parents` | the numbers of the outer levels come first, as in 1.2.3; a level with a bullet stops them |
 | `Start` | first number of this level |
 | `Indent` | where the text starts, from the margin |
 
 ```go
 list := body.AddList(lauda.ListStyle{Kind: lauda.Numbers, Levels: []lauda.ListLevel{
 	{Format: lauda.FormatUpperRoman, Pattern: "Chapter %", Indent: lauda.Cm(3)},
-	{Format: lauda.FormatDecimal, Parents: true},
+	{Format: lauda.FormatDecimal, Parents: true, Indent: lauda.Cm(4)}, // I.1.
 	{Bullet: "–"},
 }})
 list.AddItem().AddText("Scope")
